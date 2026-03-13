@@ -2489,7 +2489,8 @@ let checkIfPredecryptFlowEnabledForApplePay = connector => {
   | Processors(NUVEI)
   | Processors(ADYEN)
   | Processors(CHECKOUT)
-  | Processors(WORLDPAYVANTIV) => true
+  | Processors(WORLDPAYVANTIV)
+  | Processors(NOON) => true
   | _ => false
   }
 }
